@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101225">
+  <meta name="description" content="Free, practical study tools for planning your learning and staying on top of student life.">
+  <title>SmartStudent Hub — tools for your next big thing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="SmartStudent Hub home">
+        <span class="brand-mark" aria-hidden="true">S<span>.</span></span>
+        <span>smartstudent<span class="brand-light">hub</span></span>
+      </a>
+      <button class="menu-toggle icon-button" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#tools">Tools</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#premium">Coming soon</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode">
+          <span class="theme-icon" aria-hidden="true">☼</span>
+          <span class="theme-label">Light mode</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR STUDY SIDEKICK</p>
+        <h1>Make student life<br>feel a little <span class="gradient-text">lighter.</span></h1>
+        <p class="hero-description">The little tools that make a big difference. Plan your study time, keep track of the numbers, and get back to what matters.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#tools">Explore free tools <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#how-it-works">How it works <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-check" aria-hidden="true">✓</span> Free to use · No account needed · Your data stays on this device</div>
+      </div>
+      <div class="hero-art" aria-label="A preview of student planning tools">
+        <div class="art-glow"></div>
+        <div class="float-chip chip-top"><span class="chip-icon violet">✦</span><span><b>One step at a time</b><small>Your goals, your pace</small></span></div>
+        <div class="study-card">
+          <div class="study-card-heading"><span class="mini-mark">S.</span><span>YOUR STUDY SPACE</span><span class="live-dot" aria-label="Ready"></span></div>
+          <h2>Small steps.<br><span>Real progress.</span></h2>
+          <div class="progress-label"><span>Today's focus</span><span>Make a plan</span></div>
+          <div class="progress-track"><span></span></div>
+          <div class="study-card-footer"><span class="avatar-stack" aria-hidden="true"><i>✎</i><i>◷</i><i>✓</i></span><span>Pick a tool and get started</span></div>
+        </div>
+        <div class="float-chip chip-bottom"><span class="chip-icon blue">◷</span><span><b>Focus time</b><small>One thing at a time</small></span></div>
+        <span class="art-sparkle sparkle-one" aria-hidden="true">✦</span>
+        <span class="art-sparkle sparkle-two" aria-hidden="true">✧</span>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="About the tools">
+      <div><span class="strip-icon">⌘</span><span>Simple tools, no fuss</span></div>
+      <div><span class="strip-icon">▣</span><span>Works on your device</span></div>
+      <div><span class="strip-icon">♡</span><span>Made for student life</span></div>
+    </section>
+
+    <section class="tools-section section-shell" id="tools">
+      <div class="section-heading">
+        <div><p class="eyebrow">YOUR TOOLKIT</p><h2>What do you need<br><span class="gradient-text">a hand with?</span></h2></div>
+        <p>Pick a tool to jump right in. Everything is free, private, and ready when you are.</p>
+      </div>
+      <div class="tool-shortcuts" aria-label="Jump to a tool">
+        <a href="#tool-percentage"><span class="shortcut-icon icon-purple">％</span><span>Percentage</span><span class="shortcut-arrow">↗</span></a>
+        <a href="#tool-cgpa"><span class="shortcut-icon icon-blue">◈</span><span>CGPA</span><span class="shortcut-arrow">↗</span></a>
+        <a href="#tool-attendance"><span class="shortcut-icon icon-green">▤</span><span>Attendance</span><span class="shortcut-arrow">↗</span></a>
+        <a href="#tool-age"><span class="shortcut-icon icon-orange">◷</span><span>Age</span><span class="shortcut-arrow">↗</span></a>
+        <a href="#tool-timer"><span class="shortcut-icon icon-pink">◉</span><span>Study timer</span><span class="shortcut-arrow">↗</span></a>
+        <a href="#tool-todo"><span class="shortcut-icon icon-yellow">✓</span><span>To-do list</span><span class="shortcut-arrow">↗</span></a>
+        <a href="#tool-expenses"><span class="shortcut-icon icon-teal">↗</span><span>Expenses</span><span class="shortcut-arrow">↗</span></a>
+      </div>
+
+      <div class="tool-grid">
+        <article class="tool-card" id="tool-percentage">
+          <div class="tool-card-top"><span class="tool-icon icon-purple">％</span><span class="tool-tag">QUICK MATH</span></div>
+          <h3>Percentage calculator</h3>
+          <p>Find a percentage of any number in a moment.</p>
+          <form id="percentage-form" class="tool-form">
+            <label for="percentage-rate">What percent?</label>
+            <div class="input-with-suffix"><input id="percentage-rate" name="rate" type="number" min="0" max="1000000" step="any" placeholder="e.g. 25" required><span>%</span></div>
+            <label for="percentage-number">Of what number?</label>
+            <input id="percentage-number" name="number" type="number" min="0" step="any" placeholder="e.g. 80" required>
+            <button class="button button-small button-primary" type="submit">Calculate <span aria-hidden="true">→</span></button>
+            <p class="form-result" id="percentage-result" aria-live="polite">Your result will appear here.</p>
+          </form>
+        </article>
+
+        <article class="tool-card" id="tool-cgpa">
+          <div class="tool-card-top"><span class="tool-icon icon-blue">◈</span><span class="tool-tag">GRADE PLANNER</span></div>
+          <h3>CGPA calculator</h3>
+          <p>Calculate a credit-weighted CGPA on a 10-point scale.</p>
+          <form id="cgpa-form" class="tool-form">
+            <div class="subject-list" id="subject-list">
+              <div class="subject-row">
+                <label>Subject 1 grade point<input class="subject-grade" type="number" min="0" max="10" step="any" placeholder="e.g. 8.5" required></label>
+                <label>Credits<input class="subject-credit" type="number" min="0.01" step="any" placeholder="e.g. 4" required></label>
+              </div>
+              <div class="subject-row">
+                <label>Subject 2 grade point<input class="subject-grade" type="number" min="0" max="10" step="any" placeholder="e.g. 9" required></label>
+                <label>Credits<input class="subject-credit" type="number" min="0.01" step="any" placeholder="e.g. 3" required></label>
+              </div>
+            </div>
+            <button class="text-button" id="add-subject" type="button">＋ Add a subject</button>
+            <button class="button button-small button-primary" type="submit">Calculate CGPA <span aria-hidden="true">→</span></button>
+            <p class="form-result" id="cgpa-result" aria-live="polite">Enter each subject's grade point and credits.</p>
+          </form>
+        </article>
+
+        <article class="tool-card" id="tool-attendance">
+          <div class="tool-card-top"><span class="tool-icon icon-green">▤</span><span class="tool-tag">STAY ON TRACK</span></div>
+          <h3>Attendance calculator</h3>
+          <p>Check your attendance and how many classes you can miss.</p>
+          <form id="attendance-form" class="tool-form">
+            <div class="form-two-col">
+              <div><label for="classes-attended">Classes attended</label><input id="classes-attended" type="number" min="0" step="1" placeholder="e.g. 32" required></div>
+              <div><label for="classes-held">Classes held</label><input id="classes-held" type="number" min="1" step="1" placeholder="e.g. 40" required></div>
+            </div>
+            <label for="attendance-target">Required attendance</label>
+            <div class="input-with-suffix"><input id="attendance-target" type="number" min="0.01" max="100" step="any" value="75" required><span>%</span></div>
+            <button class="button button-small button-primary" type="submit">Check attendance <span aria-hidden="true">→</span></button>
+            <p class="form-result" id="attendance-result" aria-live="polite">Your attendance plan will appear here.</p>
+          </form>
+        </article>
+
+        <article class="tool-card" id="tool-age">
+          <div class="tool-card-top"><span class="tool-icon icon-orange">◷</span><span class="tool-tag">JUST WONDERING</span></div>
+          <h3>Age calculator</h3>
+          <p>Find your age down to the years, months, and days.</p>
+          <form id="age-form" class="tool-form">
+            <label for="birth-date">Your date of birth</label>
+            <input id="birth-date" type="date" required>
+            <button class="button button-small button-primary" type="submit">Calculate my age <span aria-hidden="true">→</span></button>
+            <p class="form-result" id="age-result" aria-live="polite">Your age will appear here.</p>
+          </form>
+        </article>
+
+        <article class="tool-card timer-card" id="tool-timer">
+          <div class="tool-card-top"><span class="tool-icon icon-pink">◉</span><span class="tool-tag">FOCUS MODE</span></div>
+          <h3>Study timer</h3>
+          <p>Set a focus session and give your next task your full attention.</p>
+          <div class="timer-settings">
+            <label for="focus-minutes">Focus minutes<input id="focus-minutes" type="number" min="1" max="180" value="25"></label>
+            <label for="break-minutes">Break minutes<input id="break-minutes" type="number" min="1" max="60" value="5"></label>
+          </div>
+          <div class="timer-face" id="timer-display" role="timer" aria-live="off">25:00</div>
+          <p class="timer-status" id="timer-status" aria-live="polite">Ready for a focus session?</p>
+          <div class="timer-actions">
+            <button class="button button-small button-primary" id="timer-start" type="button">Start focus</button>
+            <button class="button button-small button-quiet" id="timer-reset" type="button">Reset</button>
+          </div>
+        </article>
+
+        <article class="tool-card" id="tool-todo">
+          <div class="tool-card-top"><span class="tool-icon icon-yellow">✓</span><span class="tool-tag">CLEAR YOUR MIND</span></div>
+          <h3>To-do list</h3>
+          <p>Get tasks out of your head and into a list you can tackle.</p>
+          <form id="todo-form" class="todo-entry">
+            <label class="sr-only" for="todo-input">Add a task</label>
+            <input id="todo-input" type="text" maxlength="120" placeholder="What needs doing?" required>
+            <button class="button button-small button-primary" type="submit" aria-label="Add task">Add</button>
+          </form>
+          <div class="list-toolbar"><span id="todo-count">No tasks yet</span><button class="text-button" id="clear-completed" type="button">Clear completed</button></div>
+          <ul class="todo-list" id="todo-list" aria-label="Your tasks"></ul>
+          <p class="form-result" id="todo-message" aria-live="polite"></p>
+        </article>
+
+        <article class="tool-card" id="tool-expenses">
+          <div class="tool-card-top"><span class="tool-icon icon-teal">↗</span><span class="tool-tag">MONEY CHECK-IN</span></div>
+          <h3>Expense tracker</h3>
+          <p>Keep a simple eye on your spending. Entries stay on this device.</p>
+          <form id="expense-form" class="tool-form">
+            <label for="expense-description">What was it for?</label>
+            <input id="expense-description" type="text" maxlength="80" placeholder="e.g. Lunch" required>
+            <div class="form-two-col">
+              <div><label for="expense-amount">Amount</label><input id="expense-amount" type="number" min="0.01" step="0.01" placeholder="0.00" required></div>
+              <div><label for="expense-currency">Currency</label><select id="expense-currency"><option value="INR">INR ₹</option><option value="USD">USD $</option><option value="EUR">EUR €</option><option value="GBP">GBP £</option></select></div>
+            </div>
+            <label for="expense-date">Date</label>
+            <input id="expense-date" type="date" required>
+            <button class="button button-small button-primary" type="submit">Add expense <span aria-hidden="true">→</span></button>
+          </form>
+          <div class="expense-summary"><span>Total in selected currency</span><strong id="expense-total">₹0.00</strong></div>
+          <ul class="expense-list" id="expense-list" aria-label="Your expenses"></ul>
+          <p class="form-result" id="expense-message" aria-live="polite"></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="privacy-band" id="how-it-works">
+      <div class="privacy-symbol" aria-hidden="true">✦</div>
+      <div><p class="eyebrow">A LITTLE PEACE OF MIND</p><h2>Your stuff stays <span class="gradient-text">yours.</span></h2><p>Tasks and expenses are saved in your browser on this device. No account, no uploads. Clearing your browser storage will clear those saved items.</p></div>
+      <a class="button button-outline" href="#tools">Find a tool <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section class="ad-section section-shell" aria-label="Future advertising">
+      <div class="ad-placeholder"><span class="ad-label">FUTURE AD SPACE</span><p>A place for relevant student-friendly partners in the future.</p><small>No advertisements are currently displayed.</small></div>
+    </section>
+
+    <section class="premium-section section-shell" id="premium">
+      <div class="premium-copy">
+        <p class="eyebrow">ON THE HORIZON</p>
+        <h2>More room to<br><span class="gradient-text">grow your study flow.</span></h2>
+        <p>We’re exploring extra ways to make studying feel easier. These are ideas for the future, not paid features today.</p>
+        <span class="coming-badge"><span></span> Future ideas · No payments</span>
+      </div>
+      <div class="premium-cards">
+        <article class="premium-card"><span class="premium-icon">✧</span><div><h3>Study planner</h3><p>Break a big goal into small, manageable steps.</p></div><span class="planned-label">PLANNED</span></article>
+        <article class="premium-card"><span class="premium-icon">▧</span><div><h3>Revision tracker</h3><p>Keep track of topics you’ve reviewed and what’s next.</p></div><span class="planned-label">PLANNED</span></article>
+        <article class="premium-card"><span class="premium-icon">⌁</span><div><h3>More useful tools</h3><p>Thoughtful additions shaped around student needs.</p></div><span class="planned-label">PLANNED</span></article>
+      </div>
+    </section>
+
+    <section class="closing-cta">
+      <div class="cta-orb orb-one"></div><div class="cta-orb orb-two"></div>
+      <p class="eyebrow">YOU'VE GOT THIS</p>
+      <h2>One little step<br>can change your <span>whole day.</span></h2>
+      <a class="button button-light" href="#tools">Pick your first tool <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">S<span>.</span></span><span>smartstudent<span class="brand-light">hub</span></span></a><p>A little help for the big things you're working toward.</p></div>
+      <div class="footer-links"><div><h2>Explore</h2><a href="#tools">Student tools</a><a href="#how-it-works">Your privacy</a><a href="#premium">Coming soon</a></div><div><h2>Jump to a tool</h2><a href="#tool-percentage">Percentage</a><a href="#tool-timer">Study timer</a><a href="#tool-todo">To-do list</a></div></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="current-year"></span> SmartStudent Hub</span><span>Made for learning, one step at a time <span class="footer-heart">♥</span></span><a href="#home">Back to top ↑</a></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
