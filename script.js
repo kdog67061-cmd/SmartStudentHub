@@ -485,6 +485,29 @@ function initPageDetails() {
   $("#current-year").textContent = new Date().getFullYear();
 }
 
+function initBackendStatus() {
+  const status = $(".live-dot");
+  status.setAttribute("aria-label", "Checking backend");
+  status.title = "Checking backend";
+
+  fetch("/api/health")
+    .then((response) => {
+      if (!response.ok) throw new Error(`Backend returned HTTP ${response.status}`);
+      return response.json();
+    })
+    .then((health) => {
+      if (health.status !== "ok" || health.database !== "connected") {
+        throw new Error("Backend health check did not succeed.");
+      }
+      status.setAttribute("aria-label", "Backend connected");
+      status.title = "Backend connected";
+    })
+    .catch(() => {
+      status.setAttribute("aria-label", "Backend unavailable");
+      status.title = "Backend unavailable. Start the local server to connect.";
+    });
+}
+
 initTheme();
 initNavigation();
 initPercentageCalculator();
@@ -495,3 +518,4 @@ initStudyTimer();
 initTodoList();
 initExpenseTracker();
 initPageDetails();
+initBackendStatus();
